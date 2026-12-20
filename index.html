@@ -36,7 +36,7 @@
     }
   </script>
 
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=20261220-2">
 </head>
 <body>
   <a href="#main" class="skip-link">本文へスキップ</a>
@@ -792,38 +792,38 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Global Rule</strong><br><span class="tag tag-blue">全案件共通</span></td>
-                <td>どの案件でも変わらない自分の好み（日本語の口調、安全確認の約束など）。1回作れば毎回指示し直さずに済む。</td>
-                <td>
+                <td data-label="種類"><strong>Global Rule</strong><span class="tag tag-blue">全案件共通</span></td>
+                <td data-label="意義・使いどころ">どの案件でも変わらない自分の好み（日本語の口調、安全確認の約束など）。1回作れば毎回指示し直さずに済む。</td>
+                <td data-label="正規の保存場所（パス）">
                   <code>~/.gemini/config/rules/*.md</code><br>
                   <small>（単一ファイルなら <code>~/.gemini/GEMINI.md</code> も可）</small>
                 </td>
-                <td><code>rules/</code> 内は先頭に YAML 設定（<code>trigger: always_on</code> 等）が必要。<code>GEMINI.md</code> はそのまま書けて常時ON。</td>
+                <td data-label="ファイル形式のポイント"><code>rules/</code> 内は先頭に YAML 設定（<code>trigger: always_on</code> 等）が必要。<code>GEMINI.md</code> はそのまま書けて常時ON。</td>
               </tr>
               <tr>
-                <td><strong>Project Rule</strong><br><span class="tag">この案件専用</span></td>
-                <td>特定サイトやアプリの約束事（配色、レンタルサーバー構成、触ってはいけないファイルなど）。チームや他PCにも共有しやすい。</td>
-                <td>
+                <td data-label="種類"><strong>Project Rule</strong><span class="tag">この案件専用</span></td>
+                <td data-label="意義・使いどころ">特定サイトやアプリの約束事（配色、レンタルサーバー構成、触ってはいけないファイルなど）。チームや他PCにも共有しやすい。</td>
+                <td data-label="正規の保存場所（パス）">
                   <code>GEMINI.md</code>（プロジェクト直下）<br>
                   または <code>.agents/rules/*.md</code>
                 </td>
-                <td>プロジェクト直下の <code>GEMINI.md</code> が最も手軽で常時ON。複数に分けたいときだけ <code>.agents/rules/*.md</code> を使う。</td>
+                <td data-label="ファイル形式のポイント">プロジェクト直下の <code>GEMINI.md</code> が最も手軽で常時ON。複数に分けたいときだけ <code>.agents/rules/*.md</code> を使う。</td>
               </tr>
               <tr>
-                <td><strong>Global Skill</strong><br><span class="tag tag-teal">全案件共通</span></td>
-                <td>案件をまたいで何度も使う自分の得意ワザ（記事構成づくり、LP品質チェック、データ整形手順など）。</td>
-                <td>
+                <td data-label="種類"><strong>Global Skill</strong><span class="tag tag-teal">全案件共通</span></td>
+                <td data-label="意義・使いどころ">案件をまたいで何度も使う自分の得意ワザ（記事構成づくり、LP品質チェック、データ整形手順など）。</td>
+                <td data-label="正規の保存場所（パス）">
                   <code>~/.gemini/config/skills/&lt;スキル名&gt;/SKILL.md</code>
                 </td>
-                <td>フォルダ単位で作成。先頭に <code>name</code> と <code>description</code> の YAML 設定が必須。</td>
+                <td data-label="ファイル形式のポイント">フォルダ単位で作成。先頭に <code>name</code> と <code>description</code> の YAML 設定が必須。</td>
               </tr>
               <tr>
-                <td><strong>Project Skill</strong><br><span class="tag">この案件専用</span></td>
-                <td>このリポジトリ・サイト固有の定型作業（例：月次更新フロー、記事公開前チェックなど）。</td>
-                <td>
+                <td data-label="種類"><strong>Project Skill</strong><span class="tag">この案件専用</span></td>
+                <td data-label="意義・使いどころ">このリポジトリ・サイト固有の定型作業（例：月次更新フロー、記事公開前チェックなど）。</td>
+                <td data-label="正規の保存場所（パス）">
                   <code>.agents/skills/&lt;スキル名&gt;/SKILL.md</code>
                 </td>
-                <td>形式は Global Skill と同じ。作業フォルダと一緒に保存・引き継ぎできる。</td>
+                <td data-label="ファイル形式のポイント">形式は Global Skill と同じ。作業フォルダと一緒に保存・引き継ぎできる。</td>
               </tr>
             </tbody>
           </table>
@@ -1083,12 +1083,60 @@ description: >-
 
         <h3 class="subsection-title">迷わないモデル選び・3行ガイド</h3>
         <div id="monthlyModels" class="model-grid">
-          <!-- Populated from monthly-data.js -->
+          <article class="model-card">
+            <span class="tag tag-teal">NEW・無料プランの標準</span>
+            <h4 class="model-name">Gemini Helium</h4>
+            <p class="model-tagline">速くてムダが少ない、最新の基本モデル</p>
+            <p class="model-desc">2026年12月に登場した新モデル。無料プランを含むすべてのプランで使え、従来の Gemini Hydrogen よりさらに高速・高効率になりました。普段のWebアプリ作成やLP・資料整理はまずこれで十分です。</p>
+          </article>
+          <article class="model-card">
+            <span class="tag tag-blue">有料プランの定番・迷ったらこれ</span>
+            <h4 class="model-name">Orchestrator（自動おまかせ）</h4>
+            <p class="model-tagline">「考える役」と「作る役」を自動で使い分け</p>
+            <p class="model-desc">設計や難しい判断は上位モデル（Gemini Neonなど）、実作業は高速な Gemini Helium / Hydrogen に自動で割り振ってくれます。自分でモデルを切り替えずに済む一番ラクな選択です。</p>
+          </article>
+          <article class="model-card">
+            <span class="tag">有料プラン・じっくり難問向け</span>
+            <h4 class="model-name">Gemini Neon / Carbon</h4>
+            <p class="model-tagline">複雑な条件やこだわり設計を任せたいときに</p>
+            <p class="model-desc">画面が多いアプリを作りたいときや、どうしても解決しない不具合をじっくり調べてほしいときに選びます。Google AI Pro / Ultra などの有料プランで利用できます。</p>
+          </article>
         </div>
 
         <h3 class="subsection-title">今月の注目トピック（非エンジニア目線）</h3>
         <div id="monthlyHighlights" class="highlight-list">
-          <!-- Populated from monthly-data.js -->
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="tag">新モデル</span>
+              <span>2026年12月18日</span>
+            </div>
+            <h4 class="highlight-title">「Gemini Helium」が新登場！無料プランの標準モデルが大幅強化</h4>
+            <p class="highlight-summary">すべてのプランで使える新モデル Gemini Helium が展開されました。これまでの Hydrogen と同等以上の賢さを保ちながら消費トークンを大幅に抑えて最大2倍近く速くなり、無料プランの初期設定や Orchestrator の実行役としても活躍します。</p>
+          </article>
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="tag">モデル</span>
+              <span>2026年11〜12月</span>
+            </div>
+            <h4 class="highlight-title">Gemini Neon と Orchestrator（自動おまかせ）でモデル選びが簡単に</h4>
+            <p class="highlight-summary">有料プラン（Google AI Pro / Ultra など）では Orchestrator を選ぶだけで、計画を上位モデル・作業を高速モデル（Helium / Hydrogen）に自動分担してくれます。「今どのモデルに変えるべき？」と悩む場面がぐっと減りました。</p>
+          </article>
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="tag">使いやすさ</span>
+              <span>2026年11〜12月</span>
+            </div>
+            <h4 class="highlight-title">Antigravity App の「内蔵ブラウザ」がその場でプレビュー＆確認に対応</h4>
+            <p class="highlight-summary">個人アカウント向けのデスクトップ版（Antigravity App）では、別のブラウザを立ち上げなくても右側の画面でAIが作ったページやアプリをそのまま触って確認できます。設定不要で始められるのが大きな魅力です。</p>
+          </article>
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="tag">環境・公式情報</span>
+              <span>2026年12月確認</span>
+            </div>
+            <h4 class="highlight-title">Antigravity Web（ブラウザ版）と公式日本語ドキュメントが充実</h4>
+            <p class="highlight-summary">ブラウザからすぐ開ける Antigravity Web や、日本語の公式ドキュメント（モデル・権限・ルール・スキル等）が整備され、細かい仕様は公式ページでそのまま確認できるようになりました。</p>
+          </article>
         </div>
       </section>
 
@@ -1103,7 +1151,38 @@ description: >-
         </div>
 
         <div id="officialLinksGrid" class="link-grid">
-          <!-- Populated from monthly-data.js -->
+          <a class="official-card" href="https://antigravity.google/docs/overview/?hl=ja" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：Antigravity の選択・全体概要（日本語）</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">App / Web / IDE / CLI などの違いや最新画面を確認できます。</p>
+          </a>
+          <a class="official-card" href="https://antigravity.google/docs/getting-started/?hl=ja" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：スタートガイド（Getting Started）</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">ダウンロード・インストール・初回ログインの最新手順。</p>
+          </a>
+          <a class="official-card" href="https://antigravity.google/docs/models/?hl=ja" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：モデル一覧と選び方（Models）</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">Gemini Helium / Neon / Carbon や Orchestrator の最新対応状況。</p>
+          </a>
+          <a class="official-card" href="https://antigravity.google/docs/plans/?hl=ja" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：料金プランと利用枠（Plans）</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">無料プラン・Google AI Pro / Ultra の最新条件はこちら。</p>
+          </a>
+          <a class="official-card" href="https://antigravity.google/docs/permissions/?hl=ja" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：権限設定と安全対策（Permissions）</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">Request Review / Auto / Turbo の違いやサンドボックスの詳しい解説。</p>
+          </a>
+          <a class="official-card" href="https://antigravity.google/docs/rules/?hl=ja" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：ルール（Rules）＆ スキル（Skills）</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">GEMINI.md や .agents/rules、カスタムスキルの公式リファレンス。</p>
+          </a>
+          <a class="official-card" href="https://antigravity.google/docs/skills/?hl=ja" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：エージェントスキル詳細（Skills）</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">SKILL.md の書き方や配置場所、呼び出し方の詳細ドキュメント。</p>
+          </a>
+          <a class="official-card" href="https://antigravity.google.com/" target="_blank" rel="noopener noreferrer">
+            <div class="official-card-title"><span>公式：Antigravity Web を開く</span><span aria-hidden="true">↗</span></div>
+            <p class="official-card-desc">ブラウザから直接アクセスする公式Webアプリ。</p>
+          </a>
         </div>
 
         <div class="archive-box">
@@ -1151,7 +1230,7 @@ description: >-
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./monthly-data.js"></script>
-  <script src="./app.js"></script>
+  <script src="./monthly-data.js?v=20261220-2"></script>
+  <script src="./app.js?v=20261220-2"></script>
 </body>
 </html>

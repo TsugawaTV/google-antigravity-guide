@@ -19,14 +19,15 @@ Google Antigravity の公式情報（https://antigravity.google/api/releases.jso
 3. models は最大3つに絞ってください（無料プラン向け／迷ったらおまかせ／じっくり難問向け）。
 4. highlights は非エンジニアに関係する大きな変化だけ2〜4件に絞ってください（細かいCLIフラグやSDK内部仕様は省く）。
 5. officialLinks のURL切れがないか確認してください。
-6. index.html / styles.css / app.js は、明確な変更が必要な場合以外は触らないでください。
-7. 変更が終わったら、どこをどう変えたか3行で要約してください。
+6. `monthly-data.js` を更新したら、`index.html` 内の `monthly-data.js?v=...` のバージョン番号を今月の日付（例：`?v=202701`）に更新し、`#monthlyModels` / `#monthlyHighlights` / `#officialLinksGrid` のフォールバックHTMLも同じ内容に揃えてください（ブラウザキャッシュ対策とSEO対策のため）。
+7. `styles.css` や `app.js` は明確な変更が必要な場合以外は触らないでください。
+8. 変更が終わったら、どこをどう変えたか3行で要約してください。
 ```
 
 ---
 
 ## 更新後のチェックリスト（3分）
 
-- [ ] ブラウザで `index.html` を開き、ヒーロー・サイドバー・セクション5の「最終確認」年月が今月に変わっている
+- [ ] ブラウザで `index.html` を開き、ヒーロー・サイドバー・セクション6の「最終確認」年月が今月に変わっている
 - [ ] モデル3枚カードと「今月の注目トピック」が崩れず表示されている（ライト・ダーク両方）
-- [ ] 問題なければサーバーのサブディレクトリに `monthly-data.js` を上書きアップロード（＋GitHubへプッシュ）
+- [ ] 問題なければサーバーのサブディレクトリに `monthly-data.js` と `index.html` を上書きアップロード（＋GitHubへプッシュ）
