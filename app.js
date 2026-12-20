@@ -419,7 +419,30 @@
   renderMonthlyData();
 
   /* ------------------------------------------------------------------
-     9. ScrollSpy for Sidebar TOC
+     9. Reusable Tab Groups (Intermediate Templates & Prompts)
+     ------------------------------------------------------------------ */
+  document.querySelectorAll(".tab-group").forEach((group) => {
+    const buttons = Array.from(group.querySelectorAll(".tab-btn[data-tab]"));
+    const panels = Array.from(group.querySelectorAll(".tab-panel[data-tab-panel]"));
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-tab");
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-selected", String(active));
+        });
+        panels.forEach((panel) => {
+          const match = panel.getAttribute("data-tab-panel") === target;
+          panel.hidden = !match;
+        });
+      });
+    });
+  });
+
+  /* ------------------------------------------------------------------
+     10. ScrollSpy for Sidebar TOC
      ------------------------------------------------------------------ */
   const sections = Array.from(
     document.querySelectorAll("section[id]")

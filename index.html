@@ -66,7 +66,8 @@
         <a href="#choose">選び方</a>
         <a href="#tutorial">30分実践</a>
         <a href="#recipes">レシピ集</a>
-        <a href="#rescue">困ったとき</a>
+        <a href="#rescue">困ったとき・安全</a>
+        <a href="#intermediate">中級 Rule &amp; Skill</a>
         <a href="#monthly">今月の最新</a>
       </nav>
 
@@ -132,19 +133,25 @@
         <li>
           <a href="#rescue" class="toc-link">
             <span class="toc-num">4</span>
-            <span>困ったときの返し言葉</span>
+            <span>困ったとき・安全と権限</span>
+          </a>
+        </li>
+        <li>
+          <a href="#intermediate" class="toc-link">
+            <span class="toc-num">5</span>
+            <span>中級：Rule と Skill</span>
           </a>
         </li>
         <li>
           <a href="#monthly" class="toc-link">
-            <span class="toc-num">5</span>
+            <span class="toc-num">6</span>
             <span>今月の最新・モデル選び</span>
           </a>
         </li>
         <li>
           <a href="#links" class="toc-link">
-            <span class="toc-num">6</span>
-            <span>公式ドキュメント案内</span>
+            <span class="toc-num">7</span>
+            <span>公式案内・免責事項</span>
           </a>
         </li>
       </ul>
@@ -163,6 +170,7 @@
       <div class="toc-meta">
         <div>最終確認：<strong data-monthly-date>2026年12月</strong></div>
         <div>更新目安：月1回（大きな更新時）</div>
+        <a href="#disclaimer">免責事項を読む</a>
         <a href="./archive/v1-manual.html">旧版（技術詳細マニュアル）→</a>
       </div>
     </aside>
@@ -676,12 +684,385 @@
         <div id="rescueEmpty" class="rescue-empty" hidden>
           一致する項目が見つかりませんでした。別の言葉（例：「エラー」「デザイン」「戻す」）で試してみてください。
         </div>
+
+        <!-- Permissions & Turbo Mode Safety Block -->
+        <div id="permissions" class="safety-block">
+          <h3 class="subsection-title" style="margin-top: 0;">安全に使うための「権限（パーミッション）」の基本</h3>
+          <p class="section-lead" style="margin-bottom: 14px;">
+            Antigravity はパソコン内のファイル編集やコマンド実行を代わりに行ってくれるため、<strong>「どこまでAIに自動で任せるか」</strong>を3段階から選べます。慣れるまでは、必ず安全な設定のまま使いましょう。
+          </p>
+
+          <div class="perm-grid">
+            <article class="perm-card">
+              <span class="tag tag-teal">おすすめ・初期設定</span>
+              <h4 class="perm-name">Request Review（確認あり）</h4>
+              <p class="perm-desc">
+                大事な操作や作業フォルダ外へのアクセス、リスクのあるコマンドを実行する前に必ず確認を求めてくれます。<strong>初心者や普段使いは、まずこのまま</strong>が一番安心です。
+              </p>
+            </article>
+
+            <article class="perm-card">
+              <span class="tag tag-blue">慣れてきたら</span>
+              <h4 class="perm-name">Auto（自動判定）</h4>
+              <p class="perm-desc">
+                安全で元に戻せる操作は自動で進めつつ、取り消せない操作や危険な操作だけは一時停止して確認してくれます。少し慣れてきて承認ボタンを減らしたいときに便利です。
+              </p>
+            </article>
+
+            <article class="perm-card perm-card-caution">
+              <span class="tag tag-amber">慣れるまで非推奨</span>
+              <h4 class="perm-name">Turbo（制限なしで自動実行）</h4>
+              <p class="perm-desc">
+                確認なしでコマンドを実行し、PC内のファイルに広い読み書き権限を持ちます。<strong>意図しないファイル削除や変更が起きても止まらない</strong>ため、自分のPC上（Antigravity App）では仕組みに慣れるまでオンにしないのが安全です。
+              </p>
+            </article>
+          </div>
+
+          <div class="callout callout-amber">
+            <p class="callout-title">これだけ守れば安心！3つの安全習慣</p>
+            ① 必ず<strong>専用の作業フォルダ</strong>（例：<code>my-first-app</code>）を作ってその中で作業する／
+            ② 大切なファイルや既存サイトを触るときは<strong>事前にフォルダごとコピーしてバックアップ</strong>を取る／
+            ③ <strong>パスワード・クレジットカード・APIキー・顧客の個人情報</strong>は、そのままチャット欄や公開用ファイルに貼り付けない。
+            （詳しい権限仕様は <a href="https://antigravity.google/docs/permissions/?hl=ja" target="_blank" rel="noopener noreferrer">公式：権限設定ガイド ↗</a> も参考にしてください）
+          </div>
+        </div>
       </section>
 
-      <!-- ==================== SECTION 5: MONTHLY UPDATES ==================== -->
+      <!-- ==================== SECTION 5: INTERMEDIATE (RULES & SKILLS) ==================== -->
+      <section id="intermediate" class="guide-section intermediate-section">
+        <div class="section-header">
+          <span class="section-kicker">STEP 05 · ステップアップ（中級者向け）</span>
+          <h2 class="section-title">Rule と Skill で、Antigravity を「自分専用」に育てる</h2>
+          <p class="section-lead">
+            毎回「日本語で答えて」「勝手に消さないで」「いつもの手順でやって」と言い直すのが面倒になってきたら、このセクションの出番です。<strong>ここを乗り越えると、Antigravity を使いこなす自信が一気に深まります。</strong>
+          </p>
+        </div>
+
+        <div class="stepup-intro">
+          <strong>はじめに：</strong>まだ一度も使ったことがない方は、先に <a href="#tutorial">STEP 02（30分実践）</a> で1つ完成させてから戻ってきてください。まずは「Rule と Skill の違い」だけイメージできればOKです。設定ファイル自体は <strong>Antigravity 自身に書かせる</strong>ので、手作業で難しいフォルダを探す必要はありません。
+        </div>
+
+        <!-- 5-1: Difference between Rule & Skill -->
+        <h3 class="subsection-title">1. Rule と Skill の違い（ひと目で分かる比較）</h3>
+        <div class="compare-grid">
+          <article class="compare-card">
+            <span class="tag tag-blue">Rule（ルール）</span>
+            <h4 class="compare-title">いつも守ってほしい「基本方針・マイルール」</h4>
+            <p class="compare-metaphor">例えるなら：仕事場の壁に貼ってある「社内ルール・心得」</p>
+            <p>
+              会話のたびに自動で読み込まれ、AIの振る舞いの土台になります。「毎回言わなくても守ってほしいこと」を書く場所です。
+            </p>
+            <ul>
+              <li>返事は必ず自然な日本語にする</li>
+              <li>大きな書き換えやファイル削除の前に必ず相談する</li>
+              <li>このサイトでは広告を入れず、シンプルなHTMLで作る</li>
+            </ul>
+          </article>
+
+          <article class="compare-card">
+            <span class="tag tag-teal">Skill（スキル）</span>
+            <h4 class="compare-title">必要なときだけ開く「専門マニュアル・手順書」</h4>
+            <p class="compare-metaphor">例えるなら：棚に並べておき、作業時だけ取り出す「業務マニュアル」</p>
+            <p>
+              普段は「名前と説明文」だけを見て待機し、関連する作業を頼んだとき（または <code>/スキル名</code> で呼んだとき）だけ中身を読み込みます。たくさん作っても普段の会話が重くなりません。
+            </p>
+            <ul>
+              <li>毎月のモデル情報チェック＆更新手順</li>
+              <li>ブログ記事の下書きからチェックリスト作成までの手順</li>
+              <li>請求書CSVから集計レポートを作る決まった流れ</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- 5-2: Global vs Project + Official Paths -->
+        <h3 class="subsection-title">2. Global（全体）と Project（個別）の使い分け・正規パス一覧</h3>
+        <p class="section-lead" style="margin-bottom: 12px;">
+          Rule も Skill も、<strong>「自分のPC全体でいつも効かせる（Global）」</strong>か、<strong>「このフォルダ／案件だけで効かせる（Project）」</strong>の2つに分けられます。
+        </p>
+
+        <div class="path-table-wrap">
+          <table class="path-table">
+            <thead>
+              <tr>
+                <th>種類</th>
+                <th>意義・使いどころ</th>
+                <th>正規の保存場所（パス）</th>
+                <th>ファイル形式のポイント</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Global Rule</strong><br><span class="tag tag-blue">全案件共通</span></td>
+                <td>どの案件でも変わらない自分の好み（日本語の口調、安全確認の約束など）。1回作れば毎回指示し直さずに済む。</td>
+                <td>
+                  <code>~/.gemini/config/rules/*.md</code><br>
+                  <small>（単一ファイルなら <code>~/.gemini/GEMINI.md</code> も可）</small>
+                </td>
+                <td><code>rules/</code> 内は先頭に YAML 設定（<code>trigger: always_on</code> 等）が必要。<code>GEMINI.md</code> はそのまま書けて常時ON。</td>
+              </tr>
+              <tr>
+                <td><strong>Project Rule</strong><br><span class="tag">この案件専用</span></td>
+                <td>特定サイトやアプリの約束事（配色、レンタルサーバー構成、触ってはいけないファイルなど）。チームや他PCにも共有しやすい。</td>
+                <td>
+                  <code>GEMINI.md</code>（プロジェクト直下）<br>
+                  または <code>.agents/rules/*.md</code>
+                </td>
+                <td>プロジェクト直下の <code>GEMINI.md</code> が最も手軽で常時ON。複数に分けたいときだけ <code>.agents/rules/*.md</code> を使う。</td>
+              </tr>
+              <tr>
+                <td><strong>Global Skill</strong><br><span class="tag tag-teal">全案件共通</span></td>
+                <td>案件をまたいで何度も使う自分の得意ワザ（記事構成づくり、LP品質チェック、データ整形手順など）。</td>
+                <td>
+                  <code>~/.gemini/config/skills/&lt;スキル名&gt;/SKILL.md</code>
+                </td>
+                <td>フォルダ単位で作成。先頭に <code>name</code> と <code>description</code> の YAML 設定が必須。</td>
+              </tr>
+              <tr>
+                <td><strong>Project Skill</strong><br><span class="tag">この案件専用</span></td>
+                <td>このリポジトリ・サイト固有の定型作業（例：月次更新フロー、記事公開前チェックなど）。</td>
+                <td>
+                  <code>.agents/skills/&lt;スキル名&gt;/SKILL.md</code>
+                </td>
+                <td>形式は Global Skill と同じ。作業フォルダと一緒に保存・引き継ぎできる。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="path-note">
+          ※ パスの先頭にある <code>~</code>（チルダ）は、Mac/Linux ではホームフォルダ（<code>/Users/名前</code>）、Windows では <code>C:\Users\名前</code> を意味します。ドットで始まる <code>.gemini</code> や <code>.agents</code> は普段隠れているフォルダですが、<strong>次の手順のように Antigravity 自身に保存させれば、自分で探す必要はありません。</strong>
+        </p>
+
+        <!-- 5-3: Templates / Examples (Tabbed) -->
+        <h3 class="subsection-title">3. 記述例・雛形（中身はこんなシンプルなテキストです）</h3>
+        <div class="tab-group" data-tab-group="templates">
+          <div class="tab-list" role="tablist" aria-label="雛形の切り替え">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="tpl-global-rule">Global Rule 雛形</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tpl-project-rule">Project Rule 雛形</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tpl-skill">Skill（SKILL.md）雛形</button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" data-tab-panel="tpl-global-rule">
+            <div class="tab-panel-card">
+              <p class="tab-panel-desc">
+                <strong>保存先の例：</strong><code>~/.gemini/config/rules/japanese-and-workflow.md</code><br>
+                <code>rules/</code> フォルダに置く場合は、先頭に <code>---</code> で囲んだ <code>trigger: always_on</code>（毎回適用）を付けます。
+              </p>
+              <div class="prompt-box" style="margin-bottom: 0;">
+                <div class="prompt-box-head">
+                  <span>japanese-and-workflow.md の例</span>
+                  <button type="button" class="copy-btn">コピーする</button>
+                </div>
+                <pre class="prompt-text code-pre">---
+trigger: always_on
+description: 日本語優先・安全でシンプルな開発進行の基本ルール
+---
+
+# グローバルルール（日本語優先・基本方針）
+
+## 言語と文体
+- 日本語で質問されたら、回答・計画・エラー説明は自然な日本語で返す。
+- コードの変数名・関数名・ファイル名は英語のままにする。
+- 過剰な敬語は避け、読みやすい口語的な日本語にする。
+
+## 作業の進め方
+- 大規模な書き換えやファイル削除の前に、必ず方針と影響範囲を伝えて確認する。
+- 不要なビルド工程や複雑な構成を勝手に増やさず、シンプルで保守しやすい設計を優先する。
+- 不明点は推測で決め打ちせず、事前に質問する。</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" data-tab-panel="tpl-project-rule" hidden>
+            <div class="tab-panel-card">
+              <p class="tab-panel-desc">
+                <strong>保存先の例：</strong>プロジェクト直下の <code>GEMINI.md</code><br>
+                プロジェクト直下の <code>GEMINI.md</code> は YAML 設定不要でそのまま常時適用されます。
+              </p>
+              <div class="prompt-box" style="margin-bottom: 0;">
+                <div class="prompt-box-head">
+                  <span>GEMINI.md の例</span>
+                  <button type="button" class="copy-btn">コピーする</button>
+                </div>
+                <pre class="prompt-text code-pre"># このプロジェクトのルール
+
+## サイト概要と公開環境
+- 個人サイトのサブディレクトリ（例：/antigravity/）へ静的ファイルをアップロードして公開する。
+- ビルドツールや外部広告は入れず、素の HTML / CSS / JS で動かす。
+- リンクや画像パスはすべて相対パス（./）を使う。
+
+## デザイン方針
+- ライトモードを標準とし、ダークモード切替に対応する。
+- 非エンジニアにも伝わるやさしい日本語を心がける。</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" data-tab-panel="tpl-skill" hidden>
+            <div class="tab-panel-card">
+              <p class="tab-panel-desc">
+                <strong>保存先の例：</strong><code>~/.gemini/config/skills/lp-review/SKILL.md</code>（Global）または <code>.agents/skills/monthly-update/SKILL.md</code>（Project）<br>
+                <code>description</code> に「どんな時に使う手順書か」を書いておくと、AIが自動で気づいて開いてくれます。
+              </p>
+              <div class="prompt-box" style="margin-bottom: 0;">
+                <div class="prompt-box-head">
+                  <span>SKILL.md の例</span>
+                  <button type="button" class="copy-btn">コピーする</button>
+                </div>
+                <pre class="prompt-text code-pre">---
+name: lp-review
+description: >-
+  WebページやLPの公開前チェックを依頼されたときに使う。
+  スマホ表示・リンク切れ・分かりにくい専門用語を点検して改善案を出す。
+---
+
+# LP公開前チェック手順
+
+1. HTML内の画像パスやリンクが相対パス（./）になっているか確認する。
+2. 専門用語が多すぎる箇所を洗い出し、非エンジニア向けの言い換え案を出す。
+3. スマホ幅（390px）で横スクロールや文字切れが起きないか点検する。
+4. 修正が必要な点だけを「優先度順」に3〜5個に絞って日本語で報告する。</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-4: The Most Important Part — Let Antigravity Write Them Itself! -->
+        <h3 class="subsection-title">4. 【いちばん重要】自分で書かない！Antigravity 自身に作らせる方法</h3>
+        <p class="section-lead" style="margin-bottom: 14px;">
+          隠しフォルダを探したり、YAMLの書き方を暗記したりする必要はありません。<strong>「<code>agy-customizations</code> の仕様に従って正しい場所に保存して」と頼む</strong>だけで、Antigravity 自身が正規パスとルール書式を確認して安全に作成してくれます。
+        </p>
+
+        <div class="tab-group" data-tab-group="self-create">
+          <div class="tab-list" role="tablist" aria-label="Antigravityに作らせるプロンプト">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="ask-global-rule">Global Rule を作らせる</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="ask-project-rule">Project Rule を作らせる</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="ask-global-skill">Global Skill を作らせる</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="ask-project-skill">Project Skill を作らせる</button>
+          </div>
+
+          <!-- Tab 1: Global Rule (User's exact battle-tested prompt!) -->
+          <div class="tab-panel" role="tabpanel" data-tab-panel="ask-global-rule">
+            <div class="tab-panel-card">
+              <p class="tab-panel-desc">
+                <strong>最初にこれを1回だけ実行するのがおすすめ！</strong>どのプロジェクトを開いても「自然な日本語・勝手に壊さない・シンプル設計」を守ってくれるようになります。既存ファイルの上書き防止チェックも入っている安心プロンプトです。
+              </p>
+              <div class="prompt-box" style="margin-bottom: 0;">
+                <div class="prompt-box-head">
+                  <span>そのまま貼れるプロンプト（Global Rule 作成）</span>
+                  <button type="button" class="copy-btn">コピーする</button>
+                </div>
+                <pre class="prompt-text">agy-customizations の仕様に従って、以下の内容を「全プロジェクト共通のグローバルルール（Global Rule）」として正しい場所に保存してください。
+
+【作業の条件】
+・この新規プロジェクト内ではなく、PC全体（全プロジェクト）で読み込まれるグローバル用の正規フォルダに配置すること
+・ファイル名は英語で分かりやすい名前にすること（例：japanese-and-workflow.md）
+・もし同じ場所に既存のグローバルルールがすでにある場合は、勝手に上書きせずファイル一覧を教えてから確認すること
+・保存が完了したら、作成したファイルのフルパスを教えてほしい
+
+【ルール本文】
+### グローバルルール（日本語優先・基本方針）
+
+#### 言語と文体
+- ユーザーが日本語で質問している場合、すべての回答、計画書、タスク一覧、コードコメント、エラーメッセージの説明などは、できる限り自然な日本語で返すこと。
+- 英語が絶対に必要な場合（公式ドキュメントの引用、ライブラリ名、エラーメッセージ原文など）は、その部分だけ英語のまま残し、それ以外は日本語に翻訳すること。
+- コード自体（変数名、関数名、クラス名など）と、ファイル名・パスは英語のままにすること。
+- 提案するタスクや計画は、必ず日本語で見やすく箇条書きで書くこと。
+- 「〜ですね」「〜となります」などの丁寧すぎる敬語は使わず、読みやすい口語的な日本語で書くこと。
+
+#### 開発の進め方（全プロジェクト共通）
+- 既存コードの大規模な書き換え、ファイル削除、新規ライブラリ・フレームワークの導入を行う前は、必ず日本語で方針と影響範囲を提示し、合意を得てから実行すること。
+- 特別な指定がない限り、不要なビルド工程や複雑な構成を勝手に増やさず、レンタルサーバー等で素直に動くシンプルで保守しやすい設計を優先すること。
+- 仕様や実行環境に不明点がある場合は、推測で勝手に補完して実装を進めず、事前に確認すること。</pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Project Rule -->
+          <div class="tab-panel" role="tabpanel" data-tab-panel="ask-project-rule" hidden>
+            <div class="tab-panel-card">
+              <p class="tab-panel-desc">
+                特定のサイトやアプリを作り始めたら、そのフォルダを開いた状態で次のように頼みます。
+              </p>
+              <div class="prompt-box" style="margin-bottom: 0;">
+                <div class="prompt-box-head">
+                  <span>そのまま貼れるプロンプト（Project Rule 作成）</span>
+                  <button type="button" class="copy-btn">コピーする</button>
+                </div>
+                <pre class="prompt-text">agy-customizations の仕様に従って、このプロジェクト専用のルール（Project Rule）を、プロジェクト直下の GEMINI.md に作成してください。
+
+【作業の条件】
+・すでに GEMINI.md がある場合は、勝手に上書きせず内容を比較して追記案を相談すること
+・作成後に保存パスと内容の要約を日本語で教えてほしい
+
+【このプロジェクトの前提】
+・【例：自分のサイト内のサブディレクトリで公開する静的HTMLページ】
+・【例：ライトモードを基本とし、スマホでの読みやすさを最優先する】
+・【例：触ってほしくないファイルがあればここに書く】</pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Global Skill -->
+          <div class="tab-panel" role="tabpanel" data-tab-panel="ask-global-skill" hidden>
+            <div class="tab-panel-card">
+              <p class="tab-panel-desc">
+                どのフォルダでも繰り返し使いたい「自分の定番作業」を Global Skill として登録してもらう例です。
+              </p>
+              <div class="prompt-box" style="margin-bottom: 0;">
+                <div class="prompt-box-head">
+                  <span>そのまま貼れるプロンプト（Global Skill 作成）</span>
+                  <button type="button" class="copy-btn">コピーする</button>
+                </div>
+                <pre class="prompt-text">agy-customizations の仕様に従って、どのプロジェクトでも使える「グローバルスキル（Global Skill）」を正しい場所に作成してください。
+
+【作業の条件】
+・PC全体で読み込まれるグローバル用の skills フォルダに配置すること
+・スキル名は英語のハイフン区切りにすること（例：lp-review）
+・SKILL.md に必須の YAML フロントマター（name と description）を正しく入れること
+・同名のスキルがすでにある場合は上書き前に確認すること
+・完了したらフルパスと呼び出し方（/スキル名）を教えてほしい
+
+【スキルに覚えさせたい手順】
+・【例：Webページを公開する前に、リンク切れ・スマホ表示崩れ・難しい専門用語をチェックして、改善点を優先度順に3〜5個教えてほしい】</pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Project Skill -->
+          <div class="tab-panel" role="tabpanel" data-tab-panel="ask-project-skill" hidden>
+            <div class="tab-panel-card">
+              <p class="tab-panel-desc">
+                そのサイトや案件だけの定期メンテナンスなどを Project Skill にする例です。
+              </p>
+              <div class="prompt-box" style="margin-bottom: 0;">
+                <div class="prompt-box-head">
+                  <span>そのまま貼れるプロンプト（Project Skill 作成）</span>
+                  <button type="button" class="copy-btn">コピーする</button>
+                </div>
+                <pre class="prompt-text">agy-customizations の仕様に従って、このプロジェクト専用のスキル（Project Skill）を .agents/skills/ 配下に作成してください。
+
+【作業の条件】
+・スキル名は英語のハイフン区切りにすること（例：monthly-update）
+・SKILL.md に必須の YAML フロントマター（name と description）を正しく記述すること
+・完了したら作成したフルパスと、次からの使い方を日本語で教えてほしい
+
+【このプロジェクト専用の作業手順】
+・【例：月に1回、公式の最新リリース情報を確認して monthly-data.js だけを更新し、変更点を3行で報告する】</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout callout-teal">
+          <p class="callout-title">さらにラクな裏ワザ：作業のあとに <code>/learn</code> と打つだけ</p>
+          チャットの中で「ここはこうしてほしかった」「この手順を次からも覚えておいて」とやり取りした直後に、<strong><code>/learn</code></strong> と入力してみてください。Antigravity 自身が「今の学びを Rule や Skill に保存しましょうか？」と下書きを作って提案してくれます。
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 6: MONTHLY UPDATES ==================== -->
       <section id="monthly" class="guide-section">
         <div class="section-header">
-          <span class="section-kicker">STEP 05 · 月1回アップデートエリア</span>
+          <span class="section-kicker">STEP 06 · 月1回アップデートエリア</span>
           <h2 class="section-title">今月の注目アップデート ＆ おすすめモデル早見表</h2>
           <p class="section-lead">
             Antigravity は進化が速いため、このセクションだけを<strong>月に1回程度（新モデル登場や大きな更新時）</strong>メンテナンスしています。迷ったときはここだけ見ればOKです。
@@ -695,7 +1076,7 @@
               <span data-monthly-date>2026年12月</span>
             </div>
             <p id="monthlySummary" class="monthly-summary">
-              Gemini 4世代のモデルと自動おまかせ（Orchestrator）、アプリ内の内蔵ブラウザが揃い、非エンジニアでも『日本語で頼んで、その場で動きを見ながら直す』体験がぐっと身近になりました。
+              2026年12月18日に新モデル「Gemini Helium」が登場し、無料プランの標準モデルがさらに速く・賢くなりました。自動おまかせ（Orchestrator）やアプリ内蔵ブラウザと合わせて、非エンジニアでもぐっと快適に使える環境が整っています。
             </p>
           </div>
         </div>
@@ -711,13 +1092,13 @@
         </div>
       </section>
 
-      <!-- ==================== SECTION 6: OFFICIAL LINKS ==================== -->
+      <!-- ==================== SECTION 7: OFFICIAL LINKS & DISCLAIMER ==================== -->
       <section id="links" class="guide-section">
         <div class="section-header">
-          <span class="section-kicker">STEP 06 · もっと詳しく知りたい方へ</span>
+          <span class="section-kicker">STEP 07 · もっと詳しく知りたい方へ</span>
           <h2 class="section-title">公式日本語ドキュメント案内板</h2>
           <p class="section-lead">
-            細かい最新仕様、料金プランの詳細、エンジニア向けの拡張機能（MCP / Skills / CLI / SDK）は、日本語化された公式ドキュメントを見るのが最も正確です。
+            細かい最新仕様、料金プランの詳細、権限やカスタマイズのリファレンスは、日本語化された公式ドキュメントを見るのが最も正確です。
           </p>
         </div>
 
@@ -731,6 +1112,20 @@
             2026年9月時点の旧版ページは、アーカイブとしてそのまま残しています。
           </div>
           <a href="./archive/v1-manual.html" class="btn btn-secondary">旧版アーカイブを見る</a>
+        </div>
+
+        <!-- Disclaimer -->
+        <div id="disclaimer" class="disclaimer-box" aria-labelledby="disclaimerHeading">
+          <h3 id="disclaimerHeading" class="disclaimer-title">免責事項（ご利用にあたっての大切なお願い）</h3>
+          <p class="disclaimer-lead">
+            本サイトは非公式の日本語コミュニティガイドであり、Google 社が運営するものではありません。安心してご活用いただくため、以下の点をご理解のうえ自己責任にてご利用ください。
+          </p>
+          <ul class="disclaimer-list">
+            <li><strong>データの紛失・意図しない変更について：</strong>AIエージェントはファイルの作成・上書き・削除やコマンド実行を行うことができます。本ガイドの内容やプロンプト例を実行した結果として生じたデータ紛失、ファイル破損、設定変更などの損害について、制作者およびコントリビューターは一切の責任を負いません。大切なデータは必ず事前にバックアップを取って作業してください。</li>
+            <li><strong>APIキー・認証情報・機密情報の管理について：</strong>APIキー、パスワード、トークン、個人情報、社外秘データなどの漏洩や不正利用について、当サイトは責任を負いかねます。機密情報をチャット欄や公開リポジトリへ直接入力・保存しないよう十分にご注意ください。</li>
+            <li><strong>権限設定（Turboモード等）と外部費用について：</strong>Turbo モード等の自動実行設定を有効にした場合の動作、および有料プラン・API利用・外部クラウドサービス等で発生する料金は、利用者ご自身の管理・責任となります。</li>
+            <li><strong>情報の正確性・最新性について：</strong>Google Antigravity は更新頻度が非常に高いため、画面構成・モデル名・料金・パス仕様などが予告なく変更される場合があります。最新の正確な仕様は、必ず上記の公式ドキュメントをご確認ください。</li>
+          </ul>
         </div>
       </section>
 
@@ -747,6 +1142,7 @@
       <div class="footer-links">
         <a href="https://github.com/TsugawaTV/google-antigravity-guide" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://github.com/TsugawaTV/google-antigravity-guide/issues" target="_blank" rel="noopener noreferrer">改善提案（Issue）</a>
+        <a href="#disclaimer">免責事項</a>
         <a href="./archive/v1-manual.html">旧版アーカイブ</a>
         <a href="#top">ページ上部へ ↑</a>
       </div>

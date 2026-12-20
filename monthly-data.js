@@ -13,7 +13,7 @@ window.ANTIGRAVITY_MONTHLY = {
   updatedLabel: "2026年12月",
   updatedIso: "2026-12-20",
   monthlySummary:
-    "Gemini 4世代のモデルと自動おまかせ（Orchestrator）、アプリ内の内蔵ブラウザが揃い、非エンジニアでも『日本語で頼んで、その場で動きを見ながら直す』体験がぐっと身近になりました。",
+    "2026年12月18日に新モデル「Gemini Helium」が登場し、無料プランの標準モデルがさらに速く・賢くなりました。自動おまかせ（Orchestrator）やアプリ内蔵ブラウザと合わせて、非エンジニアでもぐっと快適に使える環境が整っています。",
 
   /**
    * 迷わないモデル選び（3つに厳選）
@@ -21,12 +21,12 @@ window.ANTIGRAVITY_MONTHLY = {
    */
   models: [
     {
-      badge: "無料プランOK・普段使い",
+      badge: "NEW・無料プランの標準",
       tone: "teal",
-      name: "Gemini 4 Hydrogen",
-      tagline: "速くて軽い、毎日の基本モデル",
+      name: "Gemini Helium",
+      tagline: "速くてムダが少ない、最新の基本モデル",
       description:
-        "無料プランを含むすべてのプランで使えます。簡単なWebアプリや紹介ページの作成、文章整理・CSV集計など、普段の作業はまずこれで十分です。"
+        "2026年12月に登場した新モデル。無料プランを含むすべてのプランで使え、従来の Gemini Hydrogen よりさらに高速・高効率になりました。普段のWebアプリ作成やLP・資料整理はまずこれで十分です。"
     },
     {
       badge: "有料プランの定番・迷ったらこれ",
@@ -34,12 +34,12 @@ window.ANTIGRAVITY_MONTHLY = {
       name: "Orchestrator（自動おまかせ）",
       tagline: "「考える役」と「作る役」を自動で使い分け",
       description:
-        "設計や難しい判断は上位モデル（Gemini 4 Neonなど）、細かい作業は高速なGemini 4 Hydrogenに自動で割り振ってくれます。自分でモデルを切り替えずに済む一番ラクな選択です。"
+        "設計や難しい判断は上位モデル（Gemini Neonなど）、実作業は高速な Gemini Helium / Hydrogen に自動で割り振ってくれます。自分でモデルを切り替えずに済む一番ラクな選択です。"
     },
     {
       badge: "有料プラン・じっくり難問向け",
       tone: "slate",
-      name: "Gemini 4 Neon / Carbon",
+      name: "Gemini Neon / Carbon",
       tagline: "複雑な条件やこだわり設計を任せたいときに",
       description:
         "画面が多いアプリを作りたいときや、どうしても解決しない不具合をじっくり調べてほしいときに選びます。Google AI Pro / Ultra などの有料プランで利用できます。"
@@ -51,11 +51,18 @@ window.ANTIGRAVITY_MONTHLY = {
    */
   highlights: [
     {
+      date: "2026年12月18日",
+      tag: "新モデル",
+      title: "「Gemini Helium」が新登場！無料プランの標準モデルが大幅強化",
+      summary:
+        "すべてのプランで使える新モデル Gemini Helium が展開されました。これまでの Hydrogen と同等以上の賢さを保ちながら消費トークンを大幅に抑えて最大2倍近く速くなり、無料プランの初期設定や Orchestrator の実行役としても活躍します。"
+    },
+    {
       date: "2026年11〜12月",
       tag: "モデル",
-      title: "Gemini 4 Neon・Hydrogen と Orchestrator が本格展開",
+      title: "Gemini Neon と Orchestrator（自動おまかせ）でモデル選びが簡単に",
       summary:
-        "「どのモデルを選べばいいか分からない」という悩みが激減しました。有料プランなら Orchestrator を選んでおけば、賢さとスピードのバランスをAI側で自動調整してくれます。無料プランでも Gemini 4 Hydrogen が使えます。"
+        "有料プラン（Google AI Pro / Ultra など）では Orchestrator を選ぶだけで、計画を上位モデル・作業を高速モデル（Helium / Hydrogen）に自動分担してくれます。「今どのモデルに変えるべき？」と悩む場面がぐっと減りました。"
     },
     {
       date: "2026年11〜12月",
@@ -69,7 +76,7 @@ window.ANTIGRAVITY_MONTHLY = {
       tag: "環境・公式情報",
       title: "Antigravity Web（ブラウザ版）と公式日本語ドキュメントが充実",
       summary:
-        "PCにインストールせずブラウザから使える Antigravity Web（クラウド実行は有料プラン向け・ローカル連携は広く対応）や、日本語の公式ドキュメントが整備され、細かい仕様は公式でそのまま確認できるようになりました。"
+        "ブラウザからすぐ開ける Antigravity Web や、日本語の公式ドキュメント（モデル・権限・ルール・スキル等）が整備され、細かい仕様は公式ページでそのまま確認できるようになりました。"
     }
   ],
 
@@ -90,7 +97,7 @@ window.ANTIGRAVITY_MONTHLY = {
     {
       title: "公式：モデル一覧と選び方（Models）",
       url: "https://antigravity.google/docs/models/?hl=ja",
-      description: "Gemini 4シリーズやOrchestratorの最新対応状況。"
+      description: "Gemini Helium / Neon / Carbon や Orchestrator の最新対応状況。"
     },
     {
       title: "公式：料金プランと利用枠（Plans）",
@@ -98,14 +105,24 @@ window.ANTIGRAVITY_MONTHLY = {
       description: "無料プラン・Google AI Pro / Ultra の最新条件はこちら。"
     },
     {
+      title: "公式：権限設定と安全対策（Permissions）",
+      url: "https://antigravity.google/docs/permissions/?hl=ja",
+      description: "Request Review / Auto / Turbo の違いやサンドボックスの詳しい解説。"
+    },
+    {
+      title: "公式：ルール（Rules）＆ スキル（Skills）",
+      url: "https://antigravity.google/docs/rules/?hl=ja",
+      description: "GEMINI.md や .agents/rules、カスタムスキルの公式リファレンス。"
+    },
+    {
+      title: "公式：エージェントスキル詳細（Skills）",
+      url: "https://antigravity.google/docs/skills/?hl=ja",
+      description: "SKILL.md の書き方や配置場所、呼び出し方の詳細ドキュメント。"
+    },
+    {
       title: "公式：Antigravity Web を開く",
       url: "https://antigravity.google.com/",
       description: "ブラウザから直接アクセスする公式Webアプリ。"
-    },
-    {
-      title: "公式ブログ（新機能・発表）",
-      url: "https://antigravity.google/blog/?hl=ja",
-      description: "新モデル登場や大きなアップデートの公式アナウンス。"
     }
   ]
 };
